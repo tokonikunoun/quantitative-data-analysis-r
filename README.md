@@ -36,6 +36,14 @@ Each lab contains reproducible R Markdown analysis, statistical interpretations 
 
 - [View Week 2 Lab Files](https://github.com/tokonikunoun/quantitative-data-analysis-r/tree/main/week-02)
 
+### Week 3 — Hypothesis Testing in R
+
+**Dataset:** Wisconsin Breast Cancer dataset
+
+**Topics:** Proportion tests, confidence intervals, Welch’s two-sample t-test and Q–Q plots.
+
+- [View Week 3 Report](https://tokonikunoun.github.io/quantitative-data-analysis-r/week-03/independent-practice-3.html)
+- [View Week 3 Lab Files](https://github.com/tokonikunoun/quantitative-data-analysis-r/tree/main/week-03)
 ---
 
 *Additional weekly labs will be added as I progress through the module.*
